@@ -4,6 +4,16 @@ A CLI validation tool for the Ontology YAML specification.
 
 Learn about [Ontology](https://www.geeksforgeeks.org/machine-learning/introduction-to-ontologies/).
 
+## 架构设计文档（Architecture）
+
+> **当前阶段：文档设计阶段**
+>
+> 本仓库正在重写为 .NET 10 原生 CLI 验证器。首版架构设计文档已发布，
+> 后续将基于该文档分阶段交付代码 scaffold 与 PoC。
+>
+> 📄 请查阅 [ARCHITECTURE.md](ARCHITECTURE.md) 了解系统总体架构、关键组件、
+> 接口契约、性能/安全设计决策及后续里程碑计划。
+
 ## Motivation
 
 This [Ontology YAML RFC](docs/ONTOLOGY_RFC.md) w/ CLI to **CRUD**, **validate**, and **search** (like neo4j Cypher)  
